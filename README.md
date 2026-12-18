@@ -1,24 +1,24 @@
 # Private Equity Jobs
 
-**26 open roles at 14 employers** · updated December 18, 2026
+**25 open roles at 14 employers** · updated December 18, 2026
 
 Private equity analyst, associate and investor roles at buyout, growth and secondaries firms, read daily from each firm's own careers site.
 
 Every row is read from the employer's own careers site, not a repost aggregator, and tagged by class year and the experience the posting asks for. This list is generated from [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs), a finance and law job board. ⭐ Star the repo to keep it handy.
 
-**Most openings right now:** Ares Management (5), StepStone Group (4), General Atlantic (2), Apollo Global Management (2), Goldman Sachs (2), Adams Street Partners (2), Neuberger Berman (2), T. Rowe Price (1)
+**Most openings right now:** Ares Management (5), StepStone Group (4), General Atlantic (2), Apollo Global Management (2), Goldman Sachs (2), Adams Street Partners (2), Brookfield (1), T. Rowe Price (1)
 
 Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo](https://www.bellavego.com/finance/private-equity?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs).
 
 | Firm | Role | Location | Experience / class | Posted |
 |---|---|---|---|---|
-| [T. Rowe Price](https://www.bellavego.com/firms/t-rowe-price?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | Small-Cap Growth Equity Strategy Associate Analyst | Baltimore | None required | 2026-12-17 |
 | [Brookfield](https://www.bellavego.com/firms/brookfield?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | 2027 Summer Internships: Investment | Los Angeles | 2027 FT Grad | 2026-12-17 |
 | General Atlantic | Associate, Life Sciences | New York - Park Avenue | 2+ yrs | 2026-12-17 |
 | General Atlantic | Summer Analyst, Class of 2028, Wavebreak | New York - Park Avenue | 2027 Summer Intern | 2026-12-17 |
+| [T. Rowe Price](https://www.bellavego.com/firms/t-rowe-price?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | Small-Cap Growth Equity Strategy Associate Analyst | Baltimore | None required | 2026-12-16 |
 | Oaktree Capital | 2027 Summer Internships: Investment - Private Equity |  | 2027 FT Grad | 2026-12-14 |
-| [Apollo Global Management](https://www.bellavego.com/firms/apollo-global-management?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | Associate, Consumer ABF | El Segundo | 2+ yrs | 2026-12-13 |
 | [D. E. Shaw](https://www.bellavego.com/firms/d-e-shaw?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | Cove Private Equity Deal Origination Specialist | New York | 0-2 yrs | 2026-12-13 |
+| [Apollo Global Management](https://www.bellavego.com/firms/apollo-global-management?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | Associate, Consumer ABF | El Segundo | 2+ yrs | 2026-12-13 |
 | [Apollo Global Management](https://www.bellavego.com/firms/apollo-global-management?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | Principal, Consumer Finance Investment Strategy | Woodland Hills | 8+ yrs | 2026-12-13 |
 | [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | 2028 Summer Intern - Private Equity | New York +more | 2028 Summer Intern | 2026-12-11 |
 | [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | Senior Associate, Co-Investment | Los Angeles +more | 3+ yrs | 2026-12-11 |
@@ -34,8 +34,7 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | Adams Street Partners | Associate, Primary | Chicago | 2+ yrs | 2026-11-30 |
 | Adams Street Partners | Vice President, Primary | Menlo Park | 6+ yrs | 2026-11-30 |
 | [Bain Capital](https://www.bellavego.com/firms/bain-capital/2028-summer?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | 2028 Summer Analyst, Path into Private Equity | Boston | 2028 Summer Intern | 2026-11-23 |
-| [Neuberger Berman](https://www.bellavego.com/firms/neuberger-berman/2027-summer?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | Secondaries MBA Internship Summer 2027 | New York | 2027 Summer Intern | 2026-11-17 |
-| [Neuberger Berman](https://www.bellavego.com/firms/neuberger-berman/2027-summer?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | Private Markets MBA Intern Summer 2027 - Private Equity | New York | 2027 Summer Intern | 2026-11-17 |
+| [Neuberger Berman](https://www.bellavego.com/firms/neuberger-berman/2027-summer?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | Secondaries MBA Internship Summer 2027 | New York | 2027 Summer Intern | 2026-11-18 |
 | [StepStone Group](https://www.bellavego.com/firms/stepstone-group/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | 2027 Private Equity Analyst | New York | 2027 FT Grad | 2026-11-02 |
 | [StepStone Group](https://www.bellavego.com/firms/stepstone-group/2027-summer?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | 2027 Venture Capital Summer Analyst | Baltimore | 2027 Summer Intern | 2026-11-02 |
 
