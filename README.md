@@ -1,24 +1,27 @@
 # Private Equity Jobs
 
-**25 open roles at 14 employers** · updated December 18, 2026
+**25 open roles at 15 employers** · updated December 18, 2026
 
 Private equity analyst, associate and investor roles at buyout, growth and secondaries firms, read daily from each firm's own careers site.
 
 Every row is read from the employer's own careers site, not a repost aggregator, and tagged by class year and the experience the posting asks for. This list is generated from [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs), a finance and law job board. ⭐ Star the repo to keep it handy.
 
-**Most openings right now:** Ares Management (5), StepStone Group (4), General Atlantic (2), Apollo Global Management (2), Goldman Sachs (2), Adams Street Partners (2), Brookfield (1), T. Rowe Price (1)
+**Most openings right now:** Ares Management (5), StepStone Group (4), Apollo Global Management (2), Goldman Sachs (2), Adams Street Partners (2), General Atlantic (1), Brookfield (1), T. Rowe Price (1)
+
+**3 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs).
 
 Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo](https://www.bellavego.com/finance/private-equity?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs).
 
+Quick answers with live counts: [who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs).
+
 | Firm | Role | Location | Experience / class | Posted | Apply |
 |---|---|---|---|---|---|
-| [Brookfield](https://www.bellavego.com/firms/brookfield?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | 2027 Summer Internships: Investment | Los Angeles | 2027 FT Grad | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
-| General Atlantic | Associate, Life Sciences | New York - Park Avenue | 2+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
-| General Atlantic | Summer Analyst, Class of 2028, Wavebreak | New York - Park Avenue | 2027 Summer Intern | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
-| [T. Rowe Price](https://www.bellavego.com/firms/t-rowe-price?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | Small-Cap Growth Equity Strategy Associate Analyst | Baltimore | None required | 2026-12-16 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
+| *Members only* | Associate, Life Sciences | New York - Park Avenue | 2+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
+| *Members only* | 2027 Summer Internships: Investment | Los Angeles | 2027 FT Grad | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
+| *Members only* | Small-Cap Growth Equity Strategy Associate Analyst | Baltimore | None required | 2026-12-16 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
 | Oaktree Capital | 2027 Summer Internships: Investment - Private Equity |  | 2027 FT Grad | 2026-12-14 | [Apply](https://www.bellavego.com/jobs/oaktree-capital-2027-summer-internships-investment-private-equity-837d158?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
-| [D. E. Shaw](https://www.bellavego.com/firms/d-e-shaw?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | Cove Private Equity Deal Origination Specialist | New York | 0-2 yrs | 2026-12-13 | [Apply](https://www.bellavego.com/jobs/d-e-shaw-cove-private-equity-deal-origination-specialist-d93b67e?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
 | [Apollo Global Management](https://www.bellavego.com/firms/apollo-global-management?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | Associate, Consumer ABF | El Segundo | 2+ yrs | 2026-12-13 | [Apply](https://www.bellavego.com/jobs/apollo-global-management-associate-consumer-abf-f491503?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
+| [D. E. Shaw](https://www.bellavego.com/firms/d-e-shaw?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | Cove Private Equity Deal Origination Specialist | New York | 0-2 yrs | 2026-12-13 | [Apply](https://www.bellavego.com/jobs/d-e-shaw-cove-private-equity-deal-origination-specialist-d93b67e?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
 | [Apollo Global Management](https://www.bellavego.com/firms/apollo-global-management?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | Principal, Consumer Finance Investment Strategy | Woodland Hills | 8+ yrs | 2026-12-13 | [Apply](https://www.bellavego.com/jobs/apollo-global-management-principal-consumer-finance-investment-strategy-aa7031b?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
 | [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | 2028 Summer Intern - Private Equity | New York +more | 2028 Summer Intern | 2026-12-11 | [Apply](https://www.bellavego.com/jobs/ares-management-2028-summer-intern-private-equity-c12c36c?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
 | [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | Senior Associate, Co-Investment | Los Angeles +more | 3+ yrs | 2026-12-11 | [Apply](https://www.bellavego.com/jobs/ares-management-senior-associate-co-investment-0ce9f6b?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
@@ -37,6 +40,7 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Neuberger Berman](https://www.bellavego.com/firms/neuberger-berman/2027-summer?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | Secondaries MBA Internship Summer 2027 | New York | 2027 Summer Intern | 2026-11-18 | [Apply](https://www.bellavego.com/jobs/neuberger-berman-secondaries-mba-internship-summer-2027-61650cd?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
 | [StepStone Group](https://www.bellavego.com/firms/stepstone-group/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | 2027 Private Equity Analyst | New York | 2027 FT Grad | 2026-11-02 | [Apply](https://www.bellavego.com/jobs/stepstone-group-2027-private-equity-analyst-ff53cda?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
 | [StepStone Group](https://www.bellavego.com/firms/stepstone-group/2027-summer?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | 2027 Venture Capital Summer Analyst | Baltimore | 2027 Summer Intern | 2026-11-02 | [Apply](https://www.bellavego.com/jobs/stepstone-group-2027-venture-capital-summer-analyst-0d70bb4?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
+| Warburg Pincus | 2028 US Analyst Program (Full-Time) | United States Of America | 2028 FT Grad | 2026-09-21 | [Apply](https://www.bellavego.com/jobs/warburg-pincus-2028-us-analyst-program-full-time-a11b7c5?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
 
 ## How this list works
 
@@ -73,6 +77,14 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 - [In-House Legal and General Counsel Jobs](../../../in-house-legal-jobs)
 - [Entry-Level Legal Jobs](../../../entry-level-legal-jobs)
 - [Chicago Law Jobs](../../../chicago-law-jobs)
+- [Lateral Finance Jobs (2-5 Years Experience)](../../../lateral-finance-jobs)
+- [Lateral Attorney Jobs (2-5 Years Experience)](../../../lateral-attorney-jobs)
+- [Entry-Level Investment Banking Jobs](../../../entry-level-investment-banking-jobs)
+- [Boston Law Jobs](../../../boston-law-jobs)
+- [Atlanta Law Jobs](../../../atlanta-law-jobs)
+- [Los Angeles Law Jobs](../../../los-angeles-law-jobs)
+- [Miami Law Jobs](../../../miami-law-jobs)
+- [San Francisco Finance Jobs](../../../san-francisco-finance-jobs)
 
 ---
 Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs). Spotted a wrong tag? Open an issue.
