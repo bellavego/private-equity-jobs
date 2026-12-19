@@ -1,12 +1,12 @@
 # Private Equity Jobs
 
-**25 open roles at 15 employers** · updated December 18, 2026
+**25 open roles at 15 employers** · updated December 19, 2026
 
 Private equity analyst, associate and investor roles at buyout, growth and secondaries firms, read daily from each firm's own careers site.
 
 Every row is read from the employer's own careers site, not a repost aggregator, and tagged by class year and the experience the posting asks for. This list is generated from [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs), a finance and law job board. ⭐ Star the repo to keep it handy.
 
-**Most openings right now:** Ares Management (5), StepStone Group (4), Apollo Global Management (2), Goldman Sachs (2), Adams Street Partners (2), General Atlantic (1), Brookfield (1), T. Rowe Price (1)
+**Most openings right now:** Ares Management (5), StepStone Group (4), Apollo Global Management (2), Goldman Sachs (2), Adams Street Partners (2), T. Rowe Price (1), General Atlantic (1), Brookfield (1)
 
 **3 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs).
 
@@ -14,11 +14,13 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 
 Quick answers with live counts: [who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs).
 
+Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 and it fills with every firm and the day it opened, updated daily ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs)). Or add the [recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) to Google/Apple/Outlook.
+
 | Firm | Role | Location | Experience / class | Posted | Apply |
 |---|---|---|---|---|---|
+| *Members only* | Small-Cap Growth Equity Strategy Associate Analyst | Baltimore | 2+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
 | *Members only* | Associate, Life Sciences | New York - Park Avenue | 2+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
 | *Members only* | 2027 Summer Internships: Investment | Los Angeles | 2027 FT Grad | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
-| *Members only* | Small-Cap Growth Equity Strategy Associate Analyst | Baltimore | None required | 2026-12-16 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
 | Oaktree Capital | 2027 Summer Internships: Investment - Private Equity |  | 2027 FT Grad | 2026-12-14 | [Apply](https://www.bellavego.com/jobs/oaktree-capital-2027-summer-internships-investment-private-equity-837d158?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
 | [Apollo Global Management](https://www.bellavego.com/firms/apollo-global-management?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | Associate, Consumer ABF | El Segundo | 2+ yrs | 2026-12-13 | [Apply](https://www.bellavego.com/jobs/apollo-global-management-associate-consumer-abf-f491503?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
 | [D. E. Shaw](https://www.bellavego.com/firms/d-e-shaw?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) | Cove Private Equity Deal Origination Specialist | New York | 0-2 yrs | 2026-12-13 | [Apply](https://www.bellavego.com/jobs/d-e-shaw-cove-private-equity-deal-origination-specialist-d93b67e?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
