@@ -1,6 +1,6 @@
 # Private Equity Jobs
 
-**248 open roles at 106 employers** · updated December 23, 2026
+**248 open roles at 106 employers** · updated December 24, 2026
 
 Private equity analyst, associate and investor roles at buyout, growth and secondaries firms, read daily from each firm's own careers site.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Creative Financial Staffing (via Creative Financial Staffing) (30), EY (16), Ascension Search Partners (12), SDL Search Partners (6), Ardian (6), CFGI (6), Graham Partners (5), LLR Partners (5)
 
-**40 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs).
+**39 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs).
 
 **Get the new roles that fit you by email, up to twice a day:** [start a 7-day free trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
@@ -69,7 +69,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | Controller | Scottsdale | 2+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=private-equity&utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
 | *Members only* | Commercial Deposits Business Development Manager | Riverside | 7+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=private-equity&utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
 | *Members only* | Director of Business Development & Strategic Relationships | Wynnewood | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=private-equity&utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
-| *Members only* | Private Equity Solutions Summer Internship | Charlotte | Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=private-equity&utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
+| Barings | Private Equity Solutions Summer Internship | Charlotte | Intern | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/barings-private-equity-solutions-summer-internship-f116d0c?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
 | Teacher Retirement System of Texas (via Growth Equity Interview Guide) | Senior Analyst, Private Equity Buyout | Austin | 1+ yr | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/teacher-retirement-system-of-texas-via-g-senior-analyst-private-equity-buyout-120d55f?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
 | Riverstone Earth (via Growth Equity Interview Guide) | Associate, Private Equity Buyout | New York | 2+ yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/riverstone-earth-via-growth-equity-inter-associate-private-equity-buyout-2c95e52?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
 | T. Rowe Price (via Growth Equity Interview Guide) | Analyst, Growth Equity Strategy | Baltimore | None required | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/t-rowe-price-via-growth-equity-interview-analyst-growth-equity-strategy-33084d6?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs) |
@@ -281,7 +281,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked once a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
