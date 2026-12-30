@@ -4,7 +4,7 @@
 
 Private equity analyst, associate and investor roles at buyout, growth and secondaries firms.
 
-**323 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/private-equity?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-search).
+**323 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/private-equity?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-search).
 
 Jump to: [First jobs, 0-2 years (47)](#first-jobs-0-2-years-47) · [Internships and summer programs (40)](#internships-and-summer-programs-40) · [2-5 years (141)](#2-5-years-141) · [6+ years and senior titles (95)](#6-years-and-senior-titles-95) · [New in the last 3 days (9)](#new-in-the-last-3-days-9)
 
