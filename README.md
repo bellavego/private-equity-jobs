@@ -1,37 +1,35 @@
 # Private Equity Jobs and Internships
 
-**[What do entry-level private equity analysts get paid?](https://www.bellavego.com/answers/private-equity-analyst-salary?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.answer)** Posted pay runs from $85K to $140K a year.
-
 Private equity analyst, associate and investor roles at buyout, growth and secondaries firms.
 
-**323 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/private-equity?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-search).
+**323 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/private-equity?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 9 newest roles here now ([titles](#new-in-the-last-3-days-9)).
+
+**Recent free jobs**
+
+- [Analyst, Diligence (Fall 2027)](https://www.bellavego.com/jobs/k1-investment-management-analyst-diligence-fall-2027-908ba8f?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-free) · K1 Investment Management · Manhattan Beach, CA · Class of 2027 · $95K a year · posted Dec 26
+- [Investment Associate](https://www.bellavego.com/jobs/innovation-works-investment-associate-171cf5e?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-free) · Innovation Works · Pittsburgh, PA · 2+ yrs (est.) · posted Dec 24
+- [Associate](https://www.bellavego.com/jobs/arrowroot-capital-associate-e838711?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-free) · Arrowroot Capital · Miami, FL · 2+ yrs (est.) · posted Dec 24
+- [Analyst - Sponsor and Leveraged Finance - Portfolio Management](https://www.bellavego.com/jobs/huntington-bancshares-analyst-sponsor-and-leveraged-finance-portfolio-management-5e70373?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-free) · Huntington Bancshares · Charlotte, NC +1 · 1+ yr · $52K-$101K a year · posted Dec 23
+- [Graham Partners / Private Equity Fast Track Two-Year Internship, 2027 & 2028…](https://www.bellavego.com/jobs/graham-partners-graham-partners-private-equity-fast-track-two-year-internship-2027-202-4f885e6?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-free) · Graham Partners · Newtown Square, PA · Summer 2028 · posted Dec 23
+
+**Closing in the next 60 days (3 jobs)**
+
+- **Dec 31** · [Business Performance Improvement - Director (Finance Transformation)](https://www.bellavego.com/jobs/riveron-business-performance-improvement-director-finance-transformation-8821e6a?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-closing) · Riveron · Atlanta, GA · 10+ yrs · [1 more at Riveron](https://www.bellavego.com/firms/riveron?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.closing-more)
+- **Jan 5** · [2028 Private Equity Deal Summer Analyst - Dartmouth](https://www.bellavego.com/jobs/audax-group-2028-private-equity-deal-summer-analyst-dartmouth-80fa353?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-closing) · Audax Group · Boston, MA · Summer 2028 · $115K yearly rate
 
 Jump to: [First jobs, 0-2 years (47)](#first-jobs-0-2-years-47) · [Internships and summer programs (40)](#internships-and-summer-programs-40) · [2-5 years (142)](#2-5-years-142) · [6+ years and senior titles (94)](#6-years-and-senior-titles-94) · [New in the last 3 days (9)](#new-in-the-last-3-days-9)
 
-**Closing in the next 14 days (3 jobs)**
-
-- **Dec 31** · [Business Performance Improvement - Director (Finance Transformation)](https://www.bellavego.com/jobs/riveron-business-performance-improvement-director-finance-transformation-8821e6a?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-closing) · Riveron · Atlanta, GA · [1 more at Riveron](https://www.bellavego.com/firms/riveron?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.closing-more)
-- **Jan 5** · [2028 Private Equity Deal Summer Analyst - Dartmouth](https://www.bellavego.com/jobs/audax-group-2028-private-equity-deal-summer-analyst-dartmouth-80fa353?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-closing) · Audax Group · Boston, MA
-
-**Newest free jobs**
-
-- [Analyst, Diligence (Fall 2027)](https://www.bellavego.com/jobs/k1-investment-management-analyst-diligence-fall-2027-908ba8f?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-free) · K1 Investment Management · Manhattan Beach, CA · posted Dec 26
-- [Analyst - Sponsor and Leveraged Finance - Portfolio Management](https://www.bellavego.com/jobs/huntington-bancshares-analyst-sponsor-and-leveraged-finance-portfolio-management-5e70373?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-free) · Huntington Bancshares · Charlotte, NC +1 · posted Dec 23
-- [Graham Partners / Private Equity Fast Track Two-Year Internship, 2027 & 2028…](https://www.bellavego.com/jobs/graham-partners-graham-partners-private-equity-fast-track-two-year-internship-2027-202-4f885e6?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-free) · Graham Partners · Newtown Square, PA · posted Dec 23
-- [Analyst, Investment & Acquisitions (Summer/Fall 2027)](https://www.bellavego.com/jobs/desri-analyst-investment-acquisitions-summer-fall-2027-4a04ea9?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-free) · DESRI · New York, NY · posted Dec 23
-- [Investment Professional](https://www.bellavego.com/jobs/prospect-capital-investment-professional-71fc23b?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-free) · Prospect Capital · New York, NY · posted Dec 22
-
-**A free account opens 9 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance/private-equity?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-new) or [the titles below](#new-in-the-last-3-days-9). Sign in with Google, no card.
-
 **Closest lists:** [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Summer 2028 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2028-private-equity-internships) · [Private Credit and Direct Lending Jobs](https://github.com/bellavego/private-credit-jobs) · [Venture Capital Jobs](https://github.com/bellavego/venture-capital-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
+
+**[What do entry-level private equity analysts get paid?](https://www.bellavego.com/answers/private-equity-analyst-salary?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.answer)** Posted pay runs from $85K to $140K a year.
 
 **340 open postings from 165 employers on our board** (332 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** EY (15), Advantage Capital (6), Ardian (6), CFGI (6), Graham Partners (5), Ares Management (4). 149 postings state pay and 3 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/private-equity-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/private-equity-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## First jobs, 0-2 years (47)
 
@@ -423,4 +421,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/private-equity-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/private-equity-jobs/issues/new).
