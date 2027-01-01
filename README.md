@@ -24,12 +24,6 @@ Jump to: [First jobs, 0-2 years (44)](#first-jobs-0-2-years-44) · [Internships 
 
 **[What do entry-level private equity analysts get paid?](https://www.bellavego.com/answers/private-equity-analyst-salary?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.answer)** Posted pay runs from $85K to $140K a year.
 
-**340 open postings from 165 employers on our board** (332 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** EY (15), Advantage Capital (6), Ardian (6), CFGI (6), Graham Partners (5), Ares Management (4). 149 postings state pay.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/private-equity-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
-
 ## First jobs, 0-2 years (44)
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
@@ -388,6 +382,14 @@ These are the newest roles on our board. The employer shows here on the date giv
 | 2028 Private Equity Infrastructure, Summer Analyst | New York, NY | Summer 2028 | [Opens Jan 1](https://www.bellavego.com/internships/2028-summer/private-equity?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=183f5e8&utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.locked-trial) |
 | 2028 Private Equity (BCP), Summer Analyst - New York/ San Francisco | New York, NY +1 | Summer 2028 | [Opens Jan 1](https://www.bellavego.com/internships/2028-summer/private-equity?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=e7e9de4&utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.locked-trial) |
 | 2028 Strategic Partners, Investment Summer Analyst | New York, NY | Summer 2028 | [Opens Jan 1](https://www.bellavego.com/internships/2028-summer/private-equity?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=3b2f15d&utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.locked-trial) |
+
+## This list in numbers
+
+**340 open postings from 165 employers on our board** (332 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** EY (15), Advantage Capital (6), Ardian (6), CFGI (6), Graham Partners (5), Ares Management (4). 149 postings state pay.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/private-equity-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
