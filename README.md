@@ -391,7 +391,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 
 **Employers with the most open roles:** EY (15), Blackstone (8), Advantage Capital (6), Ardian (6), CFGI (6), Graham Partners (5). 159 postings state pay.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/private-equity-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/private-equity-jobs/issues/new?template=role.yml).
 
 ## How to read this list
 
@@ -403,7 +403,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.sheet)).
-- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.calendar) for Google, Apple or Outlook.
+- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.answers).
 
 Membership adds the newest roles and up to two emails a day with roles that fit you: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.trial) with a Google account, no card.
