@@ -14,15 +14,21 @@ Private equity analyst, associate and investor roles at buyout, growth and secon
 - [Investment Associate](https://www.bellavego.com/jobs/innovation-works-investment-associate-171cf5e?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-free) · Innovation Works · Pittsburgh, PA · 2+ yrs (est.) · posted Dec 24
 - [Associate](https://www.bellavego.com/jobs/arrowroot-capital-associate-e838711?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-free) · Arrowroot Capital · Miami, FL · 2+ yrs (est.) · posted Dec 24
 
-**Closing in the next 60 days (1 job)**
+**In college?** Class of 2029: [summer 2028 internships](https://github.com/bellavego/summer-2028-private-equity-internships). Class of 2028: [summer 2027 internships](https://github.com/bellavego/summer-2027-private-equity-internships). Class of 2027: [first jobs](https://github.com/bellavego/finance-new-grad-2027).
 
-- **Jan 5** · [2028 Private Equity Deal Summer Analyst - Dartmouth](https://www.bellavego.com/jobs/audax-group-2028-private-equity-deal-summer-analyst-dartmouth-80fa353?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.top-closing) · Audax Group · Boston, MA · Summer 2028 · $115K yearly rate
-
-Jump to: [First jobs, 0-2 years (45)](#first-jobs-0-2-years-45) · [Internships and summer programs (46)](#internships-and-summer-programs-46) · [2-5 years (140)](#2-5-years-140) · [6+ years and senior titles (98)](#6-years-and-senior-titles-98) · [New in the last 3 days (3)](#new-in-the-last-3-days-3)
+Jump to: [Closing soonest](#closing-soonest) · [First jobs, 0-2 years (45)](#first-jobs-0-2-years-45) · [Internships and summer programs (46)](#internships-and-summer-programs-46) · [2-5 years (140)](#2-5-years-140) · [6+ years and senior titles (98)](#6-years-and-senior-titles-98) · [New in the last 3 days (3)](#new-in-the-last-3-days-3)
 
 **Closest lists:** [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Summer 2028 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2028-private-equity-internships) · [Private Credit and Direct Lending Jobs](https://github.com/bellavego/private-credit-jobs) · [Venture Capital Jobs](https://github.com/bellavego/venture-capital-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
 **[What do entry-level private equity analysts get paid?](https://www.bellavego.com/answers/private-equity-analyst-salary?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.answer)** Posted pay runs from $66K to $140K a year.
+
+## Closing soonest
+
+| Closes | Employer | Roles |
+|---|---|---|
+| Jan 5 | Audax Group | [2028 Private Equity Deal Summer Analyst - Dartmouth](https://www.bellavego.com/jobs/audax-group-2028-private-equity-deal-summer-analyst-dartmouth-80fa353?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.closing) |
+
+Dates are the ones employers state in their own postings; most state none. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.deadlines).
 
 ## First jobs, 0-2 years (45)
 
@@ -401,6 +407,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.sheet)).
+- [Finance interview questions](https://github.com/bellavego/finance-interview-questions): practice questions with worked answers, by topic.
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=private-equity-jobs&utm_content=private-equity-jobs.answers).
 
